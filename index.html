@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Giant teddy shop</title>
+<meta name="claude:search" content="An interactive online shop page for a giant vacuum-packed teddy bear. A live 3D teddy waves, jumps into a delivery box, then pops out and fluffs up as you scroll. You pick a size and fur colour, turn the teddy, add teddies to a cart, and send the shop a message. Playful pink, honey and berry look with chubby lettering. Opens in English, with a globe icon for Chinese and Malay, with prices in Singapore dollars. Also: teddy bear landing page, plush toy store, e-commerce product site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A giant teddy bear, vacuum-packed into one box. Pick your size and colour.">
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" as="image" href="img/sw-classic-brown.webp">
+</head>
+<body>
+
+<div id="load" role="status" aria-label="Loading">
+  <div class="lbox shake"><img src="img/sw-classic-brown.webp" alt=""><i></i><i></i><b><svg viewBox="0 0 32 29"><use href="#heart"/></svg></b></div>
+  <div class="lbar"><i></i></div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="heart" viewBox="0 0 32 29"><path d="M16 29C4 20 0 14.500 0 8.500 0 3.800 3.700 0 8.300 0 11.500 0 14.400 1.700 16 4.500 17.600 1.700 20.500 0 23.700 0 28.300 0 32 3.800 32 8.500 32 14.500 28 20 16 29Z"/></symbol>
+  <symbol id="bear" viewBox="0 0 48 48"><circle cx="10" cy="13" r="8.500" fill="#b27a4b"/><circle cx="38" cy="13" r="8.500" fill="#b27a4b"/><circle cx="10" cy="13" r="4.300" fill="#ecd3b0"/><circle cx="38" cy="13" r="4.300" fill="#ecd3b0"/><ellipse cx="24" cy="27" rx="20" ry="18" fill="#b27a4b"/><ellipse cx="24" cy="32" rx="9.500" ry="7.500" fill="#ecd3b0"/><ellipse cx="24" cy="29" rx="3.800" ry="2.600" fill="#2b1613"/><circle cx="15.500" cy="24" r="2.300" fill="#2b1613"/><circle cx="32.500" cy="24" r="2.300" fill="#2b1613"/><path d="M20.500 34q1.700 2 3.500 0q1.800 2 3.500 0" fill="none" stroke="#2b1613" stroke-width="1.500" stroke-linecap="round"/></symbol>
+  <symbol id="paw" viewBox="0 0 48 48"><ellipse cx="24" cy="32" rx="12" ry="10"/><ellipse cx="9.500" cy="22" rx="4.600" ry="6" transform="rotate(-24 9.500 22)"/><ellipse cx="18.500" cy="13" rx="4.800" ry="6.400" transform="rotate(-8 18.500 13)"/><ellipse cx="29.500" cy="13" rx="4.800" ry="6.400" transform="rotate(8 29.500 13)"/><ellipse cx="38.500" cy="22" rx="4.600" ry="6" transform="rotate(24 38.500 22)"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.300" stroke-linecap="round"><circle cx="12" cy="12" r="9.500"/><path d="M2.500 12h19M12 2.500c3.400 3 4.300 6 4.300 9.500s-.9 6.500-4.300 9.500c-3.400-3-4.300-6-4.300-9.500s.9-6.500 4.300-9.500Z"/></g></symbol>
+  <symbol id="prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M4 8h16l-1 11a2.500 2.500 0 0 1-2.500 2.300h-9A2.500 2.500 0 0 1 5 19Z" fill="currentColor"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/></symbol>
+</defs></svg>
+
+<header id="nav">
+  <a class="logo" href="#home"><svg><use href="#bear"/></svg><span data-brand>Pomfy</span></a>
+  <nav class="links" aria-label="Main"><a href="#home" data-t="home">Home</a><a href="#teddy" data-t="our">Our Teddy</a><a href="#choose" data-t="choose">Choose Your Teddy</a><a href="#unboxing" data-t="unbox">Unboxing</a><a href="#faq" data-t="faq">FAQ</a><a href="#contact" data-t="contact">Contact Us</a></nav>
+  <div class="acts"><div class="lang"><button class="chip" id="langBtn" aria-label="Language" aria-haspopup="true" aria-expanded="false"><svg><use href="#globe"/></svg></button><div class="langs"></div></div><button class="cart" id="cartBtn" aria-label="Open cart"><svg><use href="#bag"/></svg><em id="count">0</em></button>
+  <button class="chip" id="burger" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M5 8h14M5 16h14" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></button></div>
+</header>
+<div id="menu"><button class="chip" aria-label="Close menu"><svg><use href="#x"/></svg></button><a href="#home" data-t="home">Home</a><a href="#teddy" data-t="our">Our Teddy</a><a href="#choose" data-t="choose">Choose Your Teddy</a><a href="#unboxing" data-t="unbox">Unboxing</a><a href="#faq" data-t="faq">FAQ</a><a href="#contact" data-t="contact">Contact Us</a></div>
+
+<main>
+<section id="home" class="pin"><div class="frame full">
+  <h1 class="sr" data-t="h1">Huge hug. A giant teddy bear, vacuum-packed into one box.</h1>
+  <div class="word a big" data-t="huge" data-w="HUGE" aria-hidden="true">HUGE</div><div class="word b big" data-t="hug" data-w="HUG" aria-hidden="true">HUG</div>
+  <div class="sheet"></div>
+  <canvas class="stage" role="img" aria-label="A fluffy teddy bear waves, then jumps into a delivery box"></canvas>
+  <div class="call l" data-t="c1"><b>1.5 to 2.5 metres</b>Four sizes to hug</div><div class="call r" data-t="c2"><b>Six fur colours</b>Pick the one you love</div>
+  <div class="hero-ui"><div class="hero-mid"><button class="btn jam" id="hop" data-t="hop">Hop in the box</button><p data-t="intro">A giant teddy, packed small. He waves, hops in, and pops up at your home.</p></div>
+  <div class="tab"><strong data-top-size>2.5 m</strong><span data-t="tall">Our tallest teddy</span><div class="dots" role="group" aria-label="Fur colour"></div></div></div>
+</div></section>
+
+<section id="unboxing" class="pin"><div class="frame full">
+  <div class="floor"></div><h2 data-t="flat">FLAT<br>TO FLUFFY</h2>
+  <canvas class="stage" role="img" aria-label="A delivery box opens, a vacuum-packed teddy comes out and grows to full size"></canvas>
+  <div class="steps"><p aria-live="polite"></p><small data-t="note">Illustration, not to scale.</small></div>
+</div></section>
+
+<section id="teddy"><div class="frame full panels" tabindex="-1" aria-roledescription="carousel" aria-label="Teddy colours">
+  <h2 class="sr">Our Teddy in six colours</h2>
+  <div class="track"></div><div class="rbig big" aria-hidden="true"><span><b></b></span><span><b></b></span></div>
+  <canvas class="stage" role="img" aria-label="Live 3D teddy in the selected colour"></canvas>
+  <button class="btn" id="reveal" data-t="reveal">Reveal the teddy</button>
+  <div class="arrows"><button class="chip" id="pPrev" aria-label="Previous colour"><svg><use href="#prev"/></svg></button><button class="chip" id="pNext" aria-label="Next colour"><svg><use href="#next"/></svg></button></div>
+  <div class="slip" aria-live="polite"></div><div class="side"></div>
+  <button class="chip" id="close" aria-label="Close teddy details"><svg><use href="#x"/></svg></button>
+</div></section>
+
+<section id="sizes"><div class="frame">
+  <div class="sz-copy"><h2 data-t="howBig">How big is your hug?</h2><div class="bubbles" role="group" aria-label="Teddy size"></div><div class="sz-info" aria-live="polite"></div><a class="btn" href="#choose" data-t="chooseBtn">Choose your teddy</a></div>
+  <div class="sz-stage"><div class="wall"></div><div class="rule" aria-hidden="true"></div><div class="top"><b></b></div>
+    <svg class="human" viewBox="0 0 60 170" aria-hidden="true"><circle cx="30" cy="13" r="13"/><path d="M30 29c11 0 18 6 19 16l4 40c.500 5-6.500 6-7.500 1l-4-28-1 32 3 72c.200 5-9 6-9.800.500L30 102l-3.700 60.500c-.800 5.500-10 4.500-9.800-.500l3-72-1-32-4 28c-1 5-8 4-7.500-1l4-40c1-10 8-16 19-16Z"/></svg>
+    <svg class="chair" viewBox="0 0 100 95" aria-hidden="true"><rect x="16" y="4" width="68" height="62" rx="18" fill="#a33a4d"/><rect x="4" y="34" width="22" height="48" rx="11" fill="#8e2436"/><rect x="74" y="34" width="22" height="48" rx="11" fill="#8e2436"/><rect x="20" y="48" width="60" height="30" rx="11" fill="#c25468"/><path d="M14 82v12M86 82v12" stroke="#5b1e26" stroke-width="5" stroke-linecap="round"/></svg>
+    <canvas class="stage" role="img" aria-label="Teddy shown to scale beside a 1.7 metre person and an armchair"></canvas><span class="tag" data-t="person">1.7 m person</span><span class="tag chair-tag" data-t="chair">Armchair</span></div>
+</div></section>
+
+<section id="features"><div class="frame"><h2 data-t="six">Six reasons to squeeze him</h2><div class="bento"></div></div></section>
+
+<section id="rooms" class="on-dark"><div class="frame"><div class="rooms-head"><h2 data-t="fits">He fits right in</h2><div><button class="chip" id="rPrev" aria-label="Previous room"><svg><use href="#prev"/></svg></button><button class="chip" id="rNext" aria-label="Next room"><svg><use href="#next"/></svg></button></div></div><div class="reel" tabindex="0" aria-label="Teddies at home"></div></div></section>
+
+<section id="choose"><div class="frame">
+  <div class="cz-stage"><canvas class="stage" role="img" aria-label="Your teddy in 3D. Drag to turn."></canvas></div>
+  <div class="panelR"><h2 data-t="chooseBtn">Choose your teddy</h2>
+    <fieldset><legend><b data-t="size">Size:</b> <span data-size></span></legend><div class="sizes"></div></fieldset>
+    <fieldset><legend><b data-t="furL">Fur:</b> <span data-colour></span></legend><div class="furs"></div></fieldset>
+    <div class="row"><div class="price" aria-live="polite"><span data-total></span></div><div class="qty" role="group" aria-label="Quantity"><button id="qDown" aria-label="One less">−</button><output id="qty">1</output><button id="qUp" aria-label="One more">+</button></div></div>
+    <div class="buy"><button class="btn jam" id="add" data-t="add">Add to Cart</button><button class="btn" id="buy" data-t="buy">Buy Now</button></div></div>
+</div></section>
+
+<section id="faq"><div class="frame"><h2 data-t="ask">Ask the teddy</h2><div class="qas"></div></div></section>
+
+<section id="contact"><div class="frame">
+  <div class="ct-info"><h2 data-t="talk">Talk to a real human</h2><p data-t="talkP">Questions about size, delivery or a gift? Send us a note.</p><a class="mail" hidden></a></div>
+  <form id="note" novalidate><img class="rest" src="img/rest-brown.webp" alt="A brown teddy resting his head and paws on the form" loading="lazy" width="900" height="610"><label for="cName" data-t="name">Your name</label><input id="cName" name="name" autocomplete="name" maxlength="80"><label id="cAbout" for="cTopic" data-t="about">What is this about?</label><div class="drop"><button type="button" id="cTopic" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="cAbout cTopicV"><span id="cTopicV"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul role="listbox" tabindex="-1" aria-labelledby="cAbout"></ul></div><label for="cMsg" data-t="msg">Your message</label><textarea id="cMsg" name="message" rows="5" maxlength="1000"></textarea><button class="btn jam" data-t="send">Send message</button><p role="status" id="cSt"></p></form>
+</div></section>
+</main>
+
+<footer id="bye"><div class="frame"><div class="big" data-t="bye" aria-hidden="true">BYE BYE</div><canvas class="stage" role="img" aria-label="The teddy waves goodbye"></canvas>
+  <div class="hill on-dark"><div><h2 data-brand>Pomfy</h2><p data-t="foot">Giant teddies, packed small and sent to your home.</p></div>
+  <nav aria-label="Footer"><a href="#home" data-t="home">Home</a><a href="#teddy" data-t="our">Our Teddy</a><a href="#choose" data-t="choose">Choose Your Teddy</a><a href="#unboxing" data-t="unbox">Unboxing</a><a href="#faq" data-t="faq">FAQ</a><a href="#contact" data-t="contact">Contact Us</a></nav></div></div></footer>
+
+<div id="shade"></div>
+<aside id="drawer" role="dialog" aria-modal="true" aria-label="Your cart"><header><h2 data-t="yourCart">Your cart</h2><button class="chip" id="dClose" aria-label="Close cart"><svg><use href="#x"/></svg></button></header><div id="items"></div><footer></footer></aside>
+
+<script src="prices.js"></script>
+<script src="config.js"></script>
+<script src="lang.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/three.min.js"></script>
+<script src="teddy-model.js"></script>
+<script src="teddy3d.js"></script>
+<script src="fallback2d.js"></script>
+<script src="shopify.js"></script>
+<script src="shop.js"></script>
+<script src="stages.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

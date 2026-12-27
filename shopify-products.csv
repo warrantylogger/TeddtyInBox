@@ -1,0 +1,25 @@
+Title,URL handle,Description,Vendor,Published on online store,Status,SKU,Option1 name,Option1 value,Option2 name,Option2 value,Price,Charge tax,Inventory tracker,Continue selling when out of stock,Weight value (grams),Weight unit for display,Requires shipping,Fulfillment service,Gift card
+Giant Teddy,giant-teddy,"A giant teddy bear, vacuum-packed into one box.",Pomfy,true,draft,TEDDY-15-BRN,Size,1.5 m,Colour,Classic Brown,99.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-15-CRM,Size,1.5 m,Colour,Cream White,99.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-15-BGE,Size,1.5 m,Colour,Soft Beige,99.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-15-PNK,Size,1.5 m,Colour,Baby Pink,99.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-15-CHO,Size,1.5 m,Colour,Chocolate Brown,99.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-15-GRY,Size,1.5 m,Colour,Pastel Grey,99.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-18-BRN,Size,1.8 m,Colour,Classic Brown,129.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-18-CRM,Size,1.8 m,Colour,Cream White,129.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-18-BGE,Size,1.8 m,Colour,Soft Beige,129.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-18-PNK,Size,1.8 m,Colour,Baby Pink,129.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-18-CHO,Size,1.8 m,Colour,Chocolate Brown,129.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-18-GRY,Size,1.8 m,Colour,Pastel Grey,129.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-20-BRN,Size,2 m,Colour,Classic Brown,169.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-20-CRM,Size,2 m,Colour,Cream White,169.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-20-BGE,Size,2 m,Colour,Soft Beige,169.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-20-PNK,Size,2 m,Colour,Baby Pink,169.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-20-CHO,Size,2 m,Colour,Chocolate Brown,169.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-20-GRY,Size,2 m,Colour,Pastel Grey,169.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-25-BRN,Size,2.5 m,Colour,Classic Brown,239.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-25-CRM,Size,2.5 m,Colour,Cream White,239.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-25-BGE,Size,2.5 m,Colour,Soft Beige,239.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-25-PNK,Size,2.5 m,Colour,Baby Pink,239.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-25-CHO,Size,2.5 m,Colour,Chocolate Brown,239.00,true,,deny,0,kg,true,manual,false
+,giant-teddy,,,,,TEDDY-25-GRY,Size,2.5 m,Colour,Pastel Grey,239.00,true,,deny,0,kg,true,manual,false
